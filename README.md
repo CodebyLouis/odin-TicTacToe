@@ -2,7 +2,7 @@
 
 JavaScript objects and game logic practice project from The Odin Project.
 
-## 🎮 [Play the Game](https://codebylouis.github.io/odin-tictactoe/)
+## 🎮 [Play the Game](https://codebylouis.github.io/odin-TicTacToe/)
 
 ## About
 
